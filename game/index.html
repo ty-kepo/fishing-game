@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — night-market fishing</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #06283d; min-height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: "Trebuchet MS", Verdana, sans-serif; color: #dff6f2; }
+  #game { width: min(100vw, calc(100vh * 1280 / 480)); height: auto; display: block;
+          box-shadow: 0 18px 60px rgba(0,0,0,0.55); border-radius: 6px; touch-action: none; cursor: crosshair; }
+  #hint { padding: 10px 16px; font-size: 14px; text-align: center; color: #9fd8c8; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" aria-label="Lantern Tide fishing game canvas"></canvas>
+<p id="hint">Hold <b>SPACE</b> / mouse to charge a cast, release to throw · <b>W/S</b> lure depth ·
+<b>B</b> tackle shop · <b>P</b> pause · <b>M</b> mute · touch works too</p>
+<p id="status" class="sr-only" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
